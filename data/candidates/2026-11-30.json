@@ -1,0 +1,1072 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T10:41+07:00",
+ "window_days": 3,
+ "youtube_api": true,
+ "sources": [
+  {
+   "source": "Starter Story",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 4
+  },
+  {
+   "source": "Starter Story Build",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "Lenny's Podcast",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 2
+  },
+  {
+   "source": "The Skip (Nikhyl Singhal)",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "YC Root Access",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "Aakash Gupta (Product Growth)",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 1
+  },
+  {
+   "source": "Y Combinator",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 1
+  },
+  {
+   "source": "Naval",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "Every",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "Vietnam Innovators Digest",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "Lenny's Newsletter",
+   "ok": true,
+   "via": "rss",
+   "new": 2
+  },
+  {
+   "source": "Simon Willison",
+   "ok": true,
+   "via": "rss",
+   "new": 6
+  },
+  {
+   "source": "Every",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Benedict Evans",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Rob Snyder (Physics of Startups)",
+   "ok": null,
+   "note": "no feed; the Worker reads the page"
+  },
+  {
+   "source": "Aakash Gupta newsletter",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Stratechery (Ben Thompson)",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Product Talk (Teresa Torres)",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "John Cutler",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "SVPG (Marty Cagan)",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Andrew Chen",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "April Dunford",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "Jason Cohen",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Gibson Biddle",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "Brian Balfour",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Melissa Perri",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Hello China Tech",
+   "ok": true,
+   "via": "rss",
+   "new": 2
+  },
+  {
+   "source": "Y Combinator blog",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Naval",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Linear blog (Karri Saarinen)",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "OpenAI news",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Google AI blog",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Product Hunt",
+   "ok": true,
+   "via": "rss",
+   "new": 10
+  },
+  {
+   "source": "Anthropic news",
+   "ok": null,
+   "note": "no feed; the Worker reads the page"
+  },
+  {
+   "source": "Hacker News front page",
+   "ok": true,
+   "via": "rss",
+   "new": 29
+  }
+ ],
+ "items": [
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+   "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+   "published": "2026-11-30",
+   "summary": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison I made my second appearance on Lenny Rachitsky's podcast this morning (recorded on the 16th of November), a follow-up to our conversation back in April . We talked about what has changed in software engineering over the past twelve months thanks to widespread adoption of coding agents. At one point Lenny asked me if I think we will continue to need experienced engineers, and I said: There are so many skills here around understanding what's possible to build, what's a good idea to build, what are the trade-offs in these thing..."
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "sqlite-utils 4.2.2",
+   "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+   "published": "2026-11-30",
+   "summary": "Release: sqlite-utils 4.2.2 A pretty sizable bugfix release for sqlite-utils , featuring contributions from Sanidhya Saluja, Caldera, Ilya Khalafi, Syed Ahnaf Raza, Pengyi Peng, Agustin Saiz, Yewan Moon, Zihan Dai, Tanbir Hossain Ramim, Peter Olkhovets, and LucioLiu. Tags: sqlite-utils , sqlite"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Claude and I found a dwarf planet candidate",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Post-Quantum Encryption Adoption",
+   "url": "https://radar.cloudflare.com/post-quantum",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "If you want failover to work well, use it often",
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Cyanobacterium can adapt to simulated Martian conditions",
+   "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+   "url": "https://arxiv.org/abs/2611.33896",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Self-hosted software development factory",
+   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Banned from Google?",
+   "url": "https://bannedfromgoogle.com/",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+   "url": "https://arxiv.org/abs/2611.27425",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Nearly 2B credentials exposed in a publicly accessible database",
+   "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+   "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Why I can't sell you a €1 email inbox",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Microplastics in household dust",
+   "url": "https://idw-online.de/en/news881452",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Underrated reasons to be thankful VI",
+   "url": "https://dynomight.net/thanks-6/",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+   "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+   "url": "https://health.clevelandclinic.org/ozempic-babies",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Porting Old Llamasoft Games to iOS",
+   "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "The End of Robot Learning and the Last Research Agenda",
+   "url": "https://vedder.io/misc/end_of_robot_learning.html",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit",
+   "url": "https://github.com/oxydizer/rediwm",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+   "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Rumours about AI lab cracking RSA-2048",
+   "url": "https://tickernews.co/elon-musks-rumours-about-ai-lab-cracking-rsa-2048-remain-unproven/",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Increased Capacity Amplifies Direction",
+   "url": "https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html",
+   "published": "2026-11-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Starter Story",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "indie-business",
+    "founders",
+    "case-studies"
+   ],
+   "via": "youtube-api",
+   "title": "$40K/mo founder stopped marketing at $100 MRR and spent 6 months fixing churn instead 😮",
+   "url": "https://www.youtube.com/watch?v=wwmjGXuNbms",
+   "published": "2026-11-30",
+   "summary": "Meet the guy Filip. He built Bazzly, a tool that promotes your SaaS on Reddit on autopilot. Cold DMs on X plus dogfooding on Reddit got him to $100 MRR in his first month. Then he looked at his numbers. “My churn was 40% and my trial to paid was 2%.” He knew he “would have a really hard time growing with this kind of funnel.” So instead of doing more marketing, he: Talked to users who churned Talked to users who signed up but didn’t convert Used those insights to improve his core offer Repositioned with a new offer after six months The result: Churn: 40% → 25% Trial to paid: 2% → 14% Full video: https://www.youtube.com/watch?v=Ce_wXQ1BJjE"
+  },
+  {
+   "source": "Starter Story",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "indie-business",
+    "founders",
+    "case-studies"
+   ],
+   "via": "youtube-api",
+   "title": "I Copied a Proven App Idea. Now I Make $50K/Month",
+   "url": "https://www.youtube.com/watch?v=6otF6mgxzNs",
+   "published": "2026-11-30",
+   "summary": "Misha built yet another peptide tracker and makes $50K/month from it. In this video he walks through how he spotted the trending niche, grew it with TikTok slideshows, and reinvested early revenue into UGC. He'll also take on the \"don't copy other apps\" crowd and breakdown how to reverse-engineer a winning idea. *iOS App Ideas Database:* https://clickhubspot.com/9ej7 Follow Misha: https://x.com/ManevichMike Check out Stackr: https://getstackr.app/ Follow the Second Channel: @StarterStoryBuild We're hiring: starterstory.com/jobs Chapters: 0:00 - Broke to $50K/month 0:52 - Welcome, Misha! 1:17 - App breakdown 1:52 - Find proven ideas! 2:31 - Revenue and numbers behind the business 3:06 - What makes your app different? 3:39 - Founder background 4:43 - Finding the app idea 5:45 - Building and tech stack 6:45 - Early growth: zero to $10K 7:39 - Expedited payouts 8:37 - Hitting $50K/month 9:17 - Does copying work? 10:26 - App demo 11:36 - Final advice 12:45 - Takeaways and reflections! This video is an educational case study of this founder’s experience. It is not financial advice and does not guarantee any income or results. Every business is different and your results may vary."
+  },
+  {
+   "source": "Lenny's Podcast",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "career",
+    "ai-products"
+   ],
+   "via": "youtube-api",
+   "title": "Coding is solved: Now what do we do? | Simon Willison",
+   "url": "https://www.youtube.com/watch?v=izuAcwXLDso",
+   "published": "2026-11-29",
+   "summary": "Simon Willison’s first visit to the podcast was a crowd favorite, and now he’s back for round two! Simon has been a professional software engineer for 27 years, and he says the job has changed more in the past year than in the rest of his career combined. We talk about what it actually feels like to be a working engineer today. *We discuss:* 1. His predictions for 2027, and how last year’s predictions held up 2. AI mania: the can’t-put-the-AI-down state he says he’s in right now 3. “Deep blue”: the existential angst hitting engineers and mathematicians 4. How AI cracked game development, and the one-line prompt for vibe coding your first game 5. Why Simon now thinks prompt injection may be solved, which he’d thought was impossible 6. Why every engineer now needs a marketing co-founder *Brought to you by:* WorkOS—Make your app enterprise-ready, with SSO, SCIM, RBAC, and more: https://workos.com/lenny DX—Engineering intelligence for the AI era: https://getdx.com/?utm_source=lenny&utm_medium=sponsorship&utm_campaign=q42026 *Episode transcript:* https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do *Archive of all Lenny's Podcast transcripts:* https://www.dropbox.com/scl..."
+  },
+  {
+   "source": "Lenny's Newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth"
+   ],
+   "via": "rss",
+   "title": "Coding is solved—now what do we do? | Simon Willison",
+   "url": "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do",
+   "published": "2026-11-29",
+   "summary": "Listen now (74 mins) | Simon Willison on what it feels like to be a working engineer at the end of 2026"
+  },
+  {
+   "source": "Lenny's Newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth"
+   ],
+   "via": "rss",
+   "title": "🧠 Community Wisdom: Getting hired for a lower-level role, building product sense as an engineer, finding traction when a lower price isn’t enough, learning from agent traces, and more",
+   "url": "https://www.lennysnewsletter.com/p/community-wisdom-getting-hired-for",
+   "published": "2026-11-29",
+   "summary": "Community Wisdom 307"
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+   "published": "2026-11-29",
+   "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as discussed here previously ), you're very likely to get a useful result, and you may even get one that's aesthetically impressive. Most importantly, because these images are defined using code you (or the model) can make further edits to them without any of the weirdness that comes from iterating with a text-input, image-output model. Poster desi..."
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Yalqen Browser",
+   "url": "https://www.producthunt.com/products/yalqen-browser",
+   "published": "2026-11-29",
+   "summary": "An open-source Arc alternative built for developers Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Scholar Search by Context.dev",
+   "url": "https://www.producthunt.com/products/context-dev",
+   "published": "2026-11-29",
+   "summary": "Find research papers from what you half remember Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Skillland",
+   "url": "https://www.producthunt.com/products/skillland",
+   "published": "2026-11-29",
+   "summary": "Agent skills, scored before you install them Discussion | Link"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "\"This message has been on the screen for almost two hours now.\"",
+   "url": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+   "published": "2026-11-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Borland's DOS compilers, rebuilt from their own binaries",
+   "url": "https://github.com/abedegno/borland-reborn",
+   "published": "2026-11-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Starter Story",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "indie-business",
+    "founders",
+    "case-studies"
+   ],
+   "via": "youtube-api",
+   "title": "Dude never learned to code and still made $100K with a SaaS in 3 months 👀",
+   "url": "https://www.youtube.com/watch?v=267zDY2V-S4",
+   "published": "2026-11-29",
+   "summary": "Meet the guy Bogdan. He built GetEbook.ai, a tool that writes a full ebook in under 10 minutes. He has a computer science degree, but “I never knew how to code. I never liked it. So when vibe coding came in, it was a perfect match.” Full Video: https://www.youtube.com/watch?v=P3RVeg8YCg0"
+  },
+  {
+   "source": "Hello China Tech",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "china",
+    "ai",
+    "consumer-tech"
+   ],
+   "via": "rss",
+   "title": "Jensen Huang is back. China's AI money, and who paid it",
+   "url": "https://hellochinatech.com/p/weekly-recap-2026-11-29",
+   "published": "2026-11-29",
+   "summary": "Electronics added 9.7 of 16.0 points to China's industrial profit growth. Xiaomi's segment margin fell to 19.2%."
+  },
+  {
+   "source": "Aakash Gupta (Product Growth)",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "ai-pm",
+    "career"
+   ],
+   "via": "youtube-api",
+   "title": "How to win any jelly bean guessing jar",
+   "url": "https://www.youtube.com/watch?v=Kj4oPWWPMNk",
+   "published": "2026-11-28",
+   "summary": "How to win any jelly bean guessing jar. Mark Rober's method: count the beans touching a line straight across the jar, count the same line on the side, then count straight up, and multiply. His jar came out to 10 x 10 x 16 = 1,600. The real count was 1,621, so he was off by 21. Then he ate the extra 21 so his number was perfect. Idea and method: Mark Rober. Clips: Mark Rober, \"Jelly Bean Guessing Game HACK\" (YouTube Short); Pixabay footage and photos by Tariq786, anncapictures, aframeinmotion, Sophieja23, pixel1, stevepb, FoodieFactor, artsysolomon, Kathas_Fotos, ClickerHappy, Ogutier, eulainemc, igorovsyannykov. #Shorts #math #jellybeans #lifehacks If you've got a friend who loses every office raffle, send them this. And tell them to skip lunch."
+  },
+  {
+   "source": "Y Combinator",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "startups",
+    "startup-school",
+    "ai"
+   ],
+   "via": "youtube-api",
+   "title": "We Built An AI Coworker At YC That You Can Use For Free",
+   "url": "https://www.youtube.com/watch?v=2e0fJekCBxk",
+   "published": "2026-11-28",
+   "summary": "In this episode of Full Stack, Josh France and Regan Bell of the YC Labs team walk through how they developed QM, YC’s open source multiplayer agent harness. Try QM here: https://labs.ycombinator.com/qm/ Apply to Y Combinator: https://www.ycombinator.com/apply Work at a startup: https://www.ycombinator.com/jobs Chapters: 00:00 - Intro 00:16 - What’s changed in building at YC over the last 6 months? 1:14 - What is QM and what does it let people do? 1:47 - Why make QM open source? 3:09 - Show us a demo! 5:17 - How do you control how far it runs? 7:10 - Can you tokenmaxx responsibly with QM? 8:03 - What sort of tasks are YC teams using QM for? 9:48 - Band aids and main character syndrome 12:03 - What does all this mean for builders?"
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "datasette-charts-pie 0.1a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+   "published": "2026-11-28",
+   "summary": "Release: datasette-charts-pie 0.1a0 I don't like pie charts or donut charts, so I left them out of datasette-charts - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are! Here are live demos (in Datasette Lite) of Pie , Donut , Sunburst , Rose . Tags: datasette-charts , datasette , visualization"
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "datasette-charts 0.5a0",
+   "url": "https://simonwillison.net/2026/Nov/28/datasette-charts/",
+   "published": "2026-11-28",
+   "summary": "Release: datasette-charts 0.5a0 After some extensive prototyping, I added three new chart types to Datasette Charts: Calendar heatmaps , where density of dates over a year is represented as a heatmap calendar. Box plots , capturing the variance of a numeric value by representing the quartiles, median, minimum and maximum values. Active over time , which detects start / end date pairs and uses them to determine how many records were active during different time periods. Here's a calendar heat map demo in Datasette Lite, showing the publish dates of releases in the Datasette package ecosystem. T..."
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "datasette-charts 0.4a0",
+   "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+   "published": "2026-11-28",
+   "summary": "Release: datasette-charts 0.4a0 The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of friction points in the design. This release addresses those, which should make building additional chart plugins a whole lot more ergonomic. I've also added a website for the plugin, at charts.datasette.io . The new website includes a tutorial for plugin authors , and a gallery showing all of the core cha..."
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Pulldog",
+   "url": "https://www.producthunt.com/products/pulldog",
+   "published": "2026-11-28",
+   "summary": "All your PRs. In your pocket. Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Munito AI",
+   "url": "https://www.producthunt.com/products/munito-ai",
+   "published": "2026-11-28",
+   "summary": "EU inference API for open models, private by default Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "RankTheSearch",
+   "url": "https://www.producthunt.com/products/rankthesearch",
+   "published": "2026-11-28",
+   "summary": "Make the TikTok posts your buyers are already searching for Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Wender Desktop",
+   "url": "https://www.producthunt.com/products/wender",
+   "published": "2026-11-28",
+   "summary": "A 100% free Paper alternative Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Stacktrace",
+   "url": "https://www.producthunt.com/products/stacktrace",
+   "published": "2026-11-28",
+   "summary": "Real-time steering and guardrails for AI agents Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "OpenCrawl",
+   "url": "https://www.producthunt.com/products/opencrawl",
+   "published": "2026-11-28",
+   "summary": "Multiplayer for your coding agents Discussion | Link"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "How to Brew Solar Powered Coffee",
+   "url": "https://solar.lowtechmagazine.com/2025/11/how-to-brew-solar-powered-coffee/",
+   "published": "2026-11-28",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "So, I rewrote my game in C3",
+   "url": "https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/",
+   "published": "2026-11-28",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Happy 60th Birthday to PDP-10, running ITS and Zork",
+   "url": "https://hyperties.org/machine/games/zork/",
+   "published": "2026-11-28",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "An exhaustive review of design tool hover areas",
+   "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+   "published": "2026-11-28",
+   "summary": "Comments"
+  },
+  {
+   "source": "Starter Story",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "indie-business",
+    "founders",
+    "case-studies"
+   ],
+   "via": "youtube-api",
+   "title": "Bro's biggest mistake in business was not adding enough buy buttons...",
+   "url": "https://www.youtube.com/watch?v=azaP5qw2c30",
+   "published": "2026-11-28",
+   "summary": "Bro’s biggest mistake was not adding enough buy buttons. Meet Sanskar from Bangalore, India. He’s launched 30+ products. 8 of them make money, and together they’ve crossed $1M in revenue with zero employees. But in his first year, he built just one product. And he kept working on it even when it wasn’t working."
+  },
+  {
+   "source": "Lenny's Podcast",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "career",
+    "ai-products"
+   ],
+   "via": "youtube-api",
+   "title": "The Most Important Task A PM Can Do",
+   "url": "https://www.youtube.com/watch?v=VsfzasDVzgQ",
+   "published": "2026-11-27",
+   "summary": "The best PMs should actually ignore their Jira backlog | Sherif Mansour (Head of Product and AI, Atlassian)"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "NOVA",
+   "url": "https://www.producthunt.com/products/nova-26",
+   "published": "2026-11-27",
+   "summary": "Development to deployment, and everything after. Discussion | Link"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "The Math Behind Counter-Strike Surfing",
+   "url": "https://healeycodes.com/the-math-behind-counter-strike-surfing",
+   "published": "2026-11-27",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hello China Tech",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "china",
+    "ai",
+    "consumer-tech"
+   ],
+   "via": "rss",
+   "title": "China's Memory Champion Prices With the Market",
+   "url": "https://hellochinatech.com/p/cxmt-memory-prices-xiaomi-transsion",
+   "published": "2026-11-27",
+   "summary": "CXMT reported a gross margin near 90%, while Xiaomi and Transsion used operating cash in the third quarter."
+  }
+ ]
+}
