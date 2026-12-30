@@ -1,0 +1,1573 @@
+{
+ "date": "2026-12-30",
+ "generated_at": "2026-12-30T09:58+07:00",
+ "window_days": 3,
+ "youtube_api": true,
+ "sources": [
+  {
+   "source": "Starter Story",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 4
+  },
+  {
+   "source": "Starter Story Build",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "Lenny's Podcast",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 2
+  },
+  {
+   "source": "The Skip (Nikhyl Singhal)",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 2
+  },
+  {
+   "source": "YC Root Access",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "Aakash Gupta (Product Growth)",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 4
+  },
+  {
+   "source": "Y Combinator",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 2
+  },
+  {
+   "source": "Naval",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 0
+  },
+  {
+   "source": "Every",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 2
+  },
+  {
+   "source": "Vietnam Innovators Digest",
+   "ok": true,
+   "via": "youtube-api",
+   "new": 2
+  },
+  {
+   "source": "Lenny's Newsletter",
+   "ok": true,
+   "via": "rss",
+   "new": 2
+  },
+  {
+   "source": "Simon Willison",
+   "ok": true,
+   "via": "rss",
+   "new": 6
+  },
+  {
+   "source": "Every",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Benedict Evans",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Rob Snyder (Physics of Startups)",
+   "ok": null,
+   "note": "no feed; the Worker reads the page"
+  },
+  {
+   "source": "Aakash Gupta newsletter",
+   "ok": true,
+   "via": "rss",
+   "new": 5
+  },
+  {
+   "source": "Stratechery (Ben Thompson)",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Product Talk (Teresa Torres)",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "John Cutler",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "SVPG (Marty Cagan)",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Andrew Chen",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "April Dunford",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "Jason Cohen",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Gibson Biddle",
+   "ok": false,
+   "error": "HTTP Error 403: Forbidden"
+  },
+  {
+   "source": "Brian Balfour",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Melissa Perri",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Hello China Tech",
+   "ok": true,
+   "via": "rss",
+   "new": 2
+  },
+  {
+   "source": "Y Combinator blog",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Naval",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Linear blog (Karri Saarinen)",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "OpenAI news",
+   "ok": true,
+   "via": "rss",
+   "new": 0
+  },
+  {
+   "source": "Google AI blog",
+   "ok": true,
+   "via": "rss",
+   "new": 3
+  },
+  {
+   "source": "Product Hunt",
+   "ok": true,
+   "via": "rss",
+   "new": 25
+  },
+  {
+   "source": "Anthropic news",
+   "ok": null,
+   "note": "no feed; the Worker reads the page"
+  },
+  {
+   "source": "Hacker News front page",
+   "ok": true,
+   "via": "rss",
+   "new": 30
+  }
+ ],
+ "items": [
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "Jarvis",
+   "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+   "published": "2026-12-30",
+   "summary": "Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms"
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "Quoting Amos Wenger",
+   "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+   "published": "2026-12-30",
+   "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai"
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "Datasette video advent calendar retrospective",
+   "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+   "published": "2026-12-30",
+   "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to tak..."
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "A 26-year-old glibc bug that gives you root without a password",
+   "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Happy 17th Birthday to Krebsonsecurity.com",
+   "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Ask HN: Best short but information dense books?",
+   "url": "https://news.ycombinator.com/item?id=51109767",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "ChatGPT is not your friend",
+   "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+   "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Why is everyone making the same game?",
+   "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "We have forgotten that privacy is a means, not a goal [video]",
+   "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "String operations are evil",
+   "url": "https://boppreh.com/strings",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+   "url": "https://pentester.ca/blog/troomi",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Show HN: VG – A heterogeneous parallel language for CPUs and GPUs",
+   "url": "https://github.com/Kaiyao-Ge/vg-api",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "TexFont: A font that typesets LaTeX",
+   "url": "https://theblazehen.github.io/texfont/",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "5.4M Solar Panels",
+   "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Oooops they did it again",
+   "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "How Postgres Gets Developed",
+   "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/",
+   "published": "2026-12-30",
+   "summary": "Comments"
+  },
+  {
+   "source": "Starter Story",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "indie-business",
+    "founders",
+    "case-studies"
+   ],
+   "via": "youtube-api",
+   "title": "Dude had 0 ads experience and accidentally made $32,000 in one day 😃",
+   "url": "https://www.youtube.com/watch?v=BPDAzFoqCno",
+   "published": "2026-12-30",
+   "summary": "Bro had zero TikTok ads experience and made $32,000 in one day. Meet Keoni. He’s 19, and his first app ever, Cut AI, now makes around $600K/month. It uses AI to edit videos for UGC creators and TikTok Shop affiliates. Creators were already posting about the app, so he put their videos into TikTok ads. One of them ended up hitting around 1.8 million views. “I literally did not know anything about TikTok ads either.”"
+  },
+  {
+   "source": "Aakash Gupta newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "product",
+    "ai-pm"
+   ],
+   "via": "rss",
+   "title": "Career-Launching Companies for 2027",
+   "url": "https://www.news.aakashg.com/p/career-launching-companies-2027",
+   "published": "2026-12-30",
+   "summary": "The 150 companies that can launch your career in 2027, whether you are in product, design or engineering, with 5,178 open jobs linked."
+  },
+  {
+   "source": "Lenny's Podcast",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "career",
+    "ai-products"
+   ],
+   "via": "youtube-api",
+   "title": "The Problem With 996 Hustle Culture",
+   "url": "https://www.youtube.com/watch?v=MDm1dJibiTQ",
+   "published": "2026-12-29",
+   "summary": "Working 996 just to say you work hard? Suno CPO Jack Brody isn't buying it."
+  },
+  {
+   "source": "Aakash Gupta (Product Growth)",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "ai-pm",
+    "career"
+   ],
+   "via": "youtube-api",
+   "title": "\"I Don't Have Access to That Doc, So I Found It Another Way\"",
+   "url": "https://www.youtube.com/watch?v=G6KIYk6wHRE",
+   "published": "2026-12-29",
+   "summary": "An agent that stops to ask for permission has handed the task back to you. In this clip, Rachel Dowling, a former VP of Product who now coaches women in product, describes the difference she notices between tools in her own daily use. Her experience with Claude is that it hits a roadblock and says it can't access a Google Doc, so it can't complete the task, and asks her to grant access when she has a moment. Her experience with Grok Bot is that it says it can't access the doc, but found an email where she attached the relevant output, so it gets the information another way and continues. The insight: for a PM juggling a dozen things, the cost of a blocked agent isn't the task, it's the context switch. Every permission request lands back in your inbox as another small decision, and enough of those turn a productivity tool into an extra teammate who needs managing. Subscribe for more insider breakdowns on how PMs and founders actually use AI. #aiagents #GrokBot #ClaudeAI #ProductManagement #AITools #Productivity #Shorts"
+  },
+  {
+   "source": "Aakash Gupta (Product Growth)",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "ai-pm",
+    "career"
+   ],
+   "via": "youtube-api",
+   "title": "Grok Bot for PMs: Build Prototypes Without Engineering (Live Demo)",
+   "url": "https://www.youtube.com/watch?v=QDdA4g4_cK8",
+   "published": "2026-12-29",
+   "summary": "Dejan Krstic, Chief Product Officer at Product School and former Group PM at Spotify, builds a prototype while the stakeholder is still talking. I play a YouTube exec who wants a page for live creators. He turns my ask into a hypothesis prompt, interviews me while his team of Grok Bots builds, and we review the prototype together. Then we get into whether the PRD is dead and why he keeps everything in GitHub. Full Writeup: https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting?utm_source=yt-20261229 Timestamps 0:00 - Intro 1:09 - Why PMs should prototype with stakeholders in the room 2:01 - The stakeholder's ask: a page for live creators 3:21 - Turning the ask into a hypothesis prompt 4:43 - Inside the GitHub repo behind his Grok Bots 6:55 - Interview the stakeholder while it builds 8:34 - Ads 11:04 - Narrowing down who to build for 12:01 - Why the build is slow and how to speed it up 12:53 - Reviewing the YouTube prototype 13:52 - How to run these meetings well 14:16 - Grok Bot vs Cursor and Claude Code 16:15 - More of his bots: Mr. Miyagi, Gordon Gekko, MacGyver 18:09 - Other ways PMs can use Grok Bot 19:16 - Is the PRD dead? 20:00 - Your GitHub repo replaces the doc f..."
+  },
+  {
+   "source": "Y Combinator",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "startups",
+    "startup-school",
+    "ai"
+   ],
+   "via": "youtube-api",
+   "title": "3 Founder Journeys From Taipei To Silicon Valley",
+   "url": "https://www.youtube.com/watch?v=I0FtrWmzwQg",
+   "published": "2026-12-29",
+   "summary": "At Startup School Taipei, YC General Partner Jon Xu sat down with Adeel and Al Yang and Jeff Chang to talk about the three founder's paths that led them to go through Y Combinator and create successful businesses. Chapters: 00:00 — Three YC Founders With Taiwanese Roots 04:04 — Finding a Path Into Entrepreneurship 08:45 — How Adversity and Family Shape Ambition 13:02 — Starting a Company in Medical School 16:54 — The Pivot Behind SafeBase 20:14 — Listening Your Way to Product-Market Fit 23:31 — Grit, Influence, and Earning Trust 27:09 — YC’s Lessons on Focus and Customer Obsession 31:17 — Launching Fast and Returning to YC 34:29 — The YC Network and Advice for New Founders Apply to Y Combinator: https://www.ycombinator.com/apply Work at a startup: https://www.ycombinator.com/jobs"
+  },
+  {
+   "source": "Y Combinator",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "startups",
+    "startup-school",
+    "ai"
+   ],
+   "via": "youtube-api",
+   "title": "A Robot Designed to Care for Your Loved Ones",
+   "url": "https://www.youtube.com/watch?v=G-b0y9UmtNA",
+   "published": "2026-12-29",
+   "summary": "Rhem Labs (F26) is building robots to help families care for their loved ones at home. Their first robot, Rhosie, is designed to bring you your medication, remind you to take it, and call a family member if you fall. For Jacob Shen and his dad, building Rhosie was personal. They've been caregivers for their family members for over 20 years."
+  },
+  {
+   "source": "Google AI blog",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-models"
+   ],
+   "via": "rss",
+   "title": "60 of our biggest announcements in 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+   "published": "2026-12-29",
+   "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more."
+  },
+  {
+   "source": "Google AI blog",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-models"
+   ],
+   "via": "rss",
+   "title": "The latest AI news we announced in December 2026",
+   "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+   "published": "2026-12-29",
+   "summary": "Here are Google’s latest AI updates from December 2026"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "NVIDIA Open Computer Agent (NOCA)",
+   "url": "https://www.producthunt.com/products/nvidia",
+   "published": "2026-12-29",
+   "summary": "Open-source AI agent for secure computer automation Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Rimlet",
+   "url": "https://www.producthunt.com/products/rimlet",
+   "published": "2026-12-29",
+   "summary": "Control your Mac from the edges of its trackpad Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Stint Browser",
+   "url": "https://www.producthunt.com/products/stint",
+   "published": "2026-12-29",
+   "summary": "A headless browser in Rust for scripts, crawlers and agents Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Andromedus",
+   "url": "https://www.producthunt.com/products/andromedus",
+   "published": "2026-12-29",
+   "summary": "The open-source realtime database for TypeScript Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Nuko",
+   "url": "https://www.producthunt.com/products/nuko",
+   "published": "2026-12-29",
+   "summary": "AI-friendly browser-based motion design tool Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Trinkets",
+   "url": "https://www.producthunt.com/products/trinkets",
+   "published": "2026-12-29",
+   "summary": "Tiny animated SVG illustrations Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Step Code",
+   "url": "https://www.producthunt.com/products/step-3-5-flash",
+   "published": "2026-12-29",
+   "summary": "StepFun’s coding agent for long-running tasks Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Geulsoe",
+   "url": "https://www.producthunt.com/products/geulsoe",
+   "published": "2026-12-29",
+   "summary": "A typewriter diary for 2027 that never leaves your PC Discussion | Link"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Unauthorized exfiltration from a testing environment",
+   "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Europe's Electricity, Live",
+   "url": "https://380kv.eu/",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "The next wave of software innovation will come from removing layers",
+   "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "A £6 radar motion sensor that detects people through a closed door",
+   "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Building a joyful and extensive font-testing machine",
+   "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir/",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "1700 rave tapes uploaded to the Internet Archive",
+   "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+   "url": "https://github.com/simeronAI/marlin",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Building a Statically Typed Shell",
+   "url": "https://crowdhailer.me/2026-12-29/statically-typed-shell/",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "url": "https://github.com/constantterm/gln",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+   "url": "https://john-leitch.github.io/win31.html",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Small, quirky, needy: building language models from scratch [video]",
+   "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+   "url": "https://github.com/colombo-77/trapman",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "EWM – Emacs Wayland Manager",
+   "url": "https://codeberg.org/ezemtsov/ewm",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Scientists turned fish cells into lasers",
+   "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Hacker News front page",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches",
+    "ai"
+   ],
+   "via": "rss",
+   "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+   "url": "https://melb.now/",
+   "published": "2026-12-29",
+   "summary": "Comments"
+  },
+  {
+   "source": "Starter Story",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "indie-business",
+    "founders",
+    "case-studies"
+   ],
+   "via": "youtube-api",
+   "title": "Bro generated $500,000 in 31 days with his first AI app 😱",
+   "url": "https://www.youtube.com/watch?v=tufbeq8CCv4",
+   "published": "2026-12-29",
+   "summary": "Meet Keoni. He’s 19, and his very first app, Cut AI, now makes around $600K/month. It edits talking videos for UGC creators and TikTok Shop affiliates. It cuts the dead space, retakes, and filler words for them. Most apps try to win by being cheap. Keoni went higher ticket: Sells a lot of monthly subscriptions Priced the annual plan at around $700, which was only “a slight discount” Still gets “a lot of annual buyers, which is pretty crazy” Sits at around 90% margins before ads Keeps around 60-65% after ads and everything else"
+  },
+  {
+   "source": "The Skip (Nikhyl Singhal)",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "product-leadership",
+    "career"
+   ],
+   "via": "youtube-api",
+   "title": "JZ on why big tech is hiring ex-founders and PMs with startup experience #productmanagement",
+   "url": "https://www.youtube.com/watch?v=GEImPePbemA",
+   "published": "2026-12-29",
+   "summary": ""
+  },
+  {
+   "source": "Every",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "ai-native-work",
+    "ai-products"
+   ],
+   "via": "youtube-api",
+   "title": "AI Makes Your Brand Look Boring",
+   "url": "https://www.youtube.com/watch?v=-wikZCyALUg",
+   "published": "2026-12-29",
+   "summary": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&utm_campaign=thesis2027&utm_content=thesistalkagenticbrands Why does AI produce work that follows the rules of your brand but still feels wrong? At Thesis: 2027, Little Plains founder Emmett Shine explains how to turn strategy, voice, visuals, and the reasoning behind them into a shared system that both people and agents can use. Thesis: 2027 is made possible by our founding partners, Lovable and Notion. Lovable is the fastest way to turn ideas into software people love: https://link.lovable.dev/every Notion is the collaborative AI workspace where teams and agents work side by side: http://ntn.so/thesis Timestamps: 00:00 Why brands need agentic systems 05:49 What an agentic brand system contains 06:36 Teaching the reason behind every rule 07:41 Competent work that still misses the mark 09:31 Consistency without identical outputs 13:39 Selling systems rather than one-off outputs"
+  },
+  {
+   "source": "Vietnam Innovators Digest",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "vietnam",
+    "startups",
+    "sea"
+   ],
+   "via": "youtube-api",
+   "title": "Xuất khẩu tỷ đô, vì sao đồ gỗ Việt vẫn thiếu tên tuổi?",
+   "url": "https://www.youtube.com/watch?v=owRAwQtkby8",
+   "published": "2026-12-29",
+   "summary": "[English below] Có thể bạn từng lật một món đồ ở nước ngoài lên và thấy dòng chữ “Made in Vietnam”. Vui thì có vui, nhưng ai là người đã làm ra nó? Với đồ nội thất gỗ, câu hỏi này thường không có lời đáp. Ông Larry Hu chia sẻ vì sao tên nhà máy hiếm khi đến được với người dùng, và xuất khẩu qua thương mại điện tử đang giúp nhà sản xuất Việt đến gần khách hàng hơn bằng thương hiệu của mình ra sao. Xem phiên bản đầy đủ của cuộc trò chuyện trên các kênh YouTube, Spotify hoặc Apple Podcasts của Vietnam Innovators Digest để lắng nghe trọn vẹn chia sẻ từ ông Larry Hu - Head of Amazon Global Selling, Southeast Asia và ông Huỳnh Lê Đại Thắng - Founder & CEO, Nghĩa Sơn Furniture. — Maybe you've turned something over in a shop abroad and found the words “Made in Vietnam”. It's a nice feeling, but who actually made it? With wooden furniture, that question often goes unanswered. Mr. Larry Hu shares why the factory's name rarely reaches the customer, and how ecommerce export is bringing Vietnamese manufacturers closer to buyers under their own brands. Watch the full episode on Vietnam Innovators Digest's YouTube, Spotify and Apple Podcasts channels to hear more from Mr. Larry Hu, Head of Amazon..."
+  },
+  {
+   "source": "Vietnam Innovators Digest",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "vietnam",
+    "startups",
+    "sea"
+   ],
+   "via": "youtube-api",
+   "title": "3 Shifts To Take Vietnamese Manufacturers From OEMs To Global Brands | Larry Hu & Dai Thang | EP 420",
+   "url": "https://www.youtube.com/watch?v=6bFODOphXvM",
+   "published": "2026-12-29",
+   "summary": "Đừng quên đăng ký theo dõi Vietnam Innovators Digest nhé: https://www.youtube.com/c/vietnaminnovatorsdigest Xem trọn bộ playlist tại đây: Host: Hảo Trần Khách mời: Ông Larry Hu - Head of Amazon Global Selling, Southeast Asia & Ông Huỳnh Lê Đại Thắng - Founder & CEO, Nghĩa Sơn Furniture EN 00:00 Teaser 00:44 Introduction: Larry Hu & Huỳnh Lê Đại Thắng 02:36 Why wood and wooden furniture? 05:42 20 years in B2B: from ODM supplier to “no name of our own” 06:43 Why start a consumer brand: the 2023 B2B slowdown 07:52 How the distance between factory and consumer has changed 10:43 Middlemen, value capture and direct-to-consumer 11:41 Getting closer to end customers 12:38 Business origins since 2006 14:07 Lessons from three years of e-commerce 15:18 Why factory owners should explore B2C 16:17 OEM vs. e-commerce export: three key differences 19:08 Losing clients over price: a matter of survival 21:08 The next generation in the family business 22:00 How Victory Relax started with Amazon 23:32 Are Vietnamese manufacturers ready to change? 25:18 The first sale: decking tiles 26:39 What it takes: investment, team and support 27:24 Selling furniture online: first mile, last mile, user experience..."
+  },
+  {
+   "source": "Aakash Gupta newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "product",
+    "ai-pm"
+   ],
+   "via": "rss",
+   "title": "You should be AI prototyping live in meetings.",
+   "url": "https://www.news.aakashg.com/p/ai-prototyping-stakeholder-meeting",
+   "published": "2026-12-29",
+   "summary": "I timed Claude Code, Codex, Base44, Bolt, Antigravity and Magic Patterns on one real feature. Get a clickable prototype in under a minute, live in the meeting."
+  },
+  {
+   "source": "Aakash Gupta newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "product",
+    "ai-pm"
+   ],
+   "via": "rss",
+   "title": "How to AI Prototype Live in a Meeting, with Dejan Krstic, ex-Group PM at Spotify",
+   "url": "https://www.news.aakashg.com/p/dejan-krstic-podcast",
+   "published": "2026-12-29",
+   "summary": "He builds a prototype while the stakeholder is still talking."
+  },
+  {
+   "source": "Aakash Gupta newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "product",
+    "ai-pm"
+   ],
+   "via": "rss",
+   "title": "The Ultimate Guide to Managing a Team of Agents, with Rachel Dowling",
+   "url": "https://www.news.aakashg.com/p/rachel-dowling-podcast",
+   "published": "2026-12-29",
+   "summary": "She runs her business on a team of Grok Bots, and builds a new one live."
+  },
+  {
+   "source": "Aakash Gupta newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "product",
+    "ai-pm"
+   ],
+   "via": "rss",
+   "title": "How to Excel at AI Usage in 2027, with Ryan Glasgow, CEO of Sprig",
+   "url": "https://www.news.aakashg.com/p/ryan-glasgow-podcast",
+   "published": "2026-12-29",
+   "summary": "The five rungs of AI usage, and the four questions he screens every PM with."
+  },
+  {
+   "source": "Aakash Gupta (Product Growth)",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "ai-pm",
+    "career"
+   ],
+   "via": "youtube-api",
+   "title": "She Wakes Up to a LinkedIn Post Already Drafted in Her Voice",
+   "url": "https://www.youtube.com/watch?v=AN1Ig2NUhvU",
+   "published": "2026-12-28",
+   "summary": "Every morning there's a LinkedIn post waiting for her, written from conversations she actually had. In this clip, Rachel Dowling, a former VP of Product who now coaches women in product, opens up the agent she calls LinkedIn Lucy. Routines read her Granola meeting notes, filtered to specific types of calls, pull out what it judges to be the most interesting material, and draft a post in her voice file. She doesn't publish them verbatim. But the harder part, having something to say, is already done. Then the piece most people skip. A weekly routine reviews her LinkedIn performance, looking at engagement, comments and saves, and improves its own LinkedIn skill based on what worked. She also has rules for which connection requests to accept and which to pass over, which removes the daily triage. The insight: the posts stay grounded in her own conversations and expertise, because the input is her actual calls rather than a prompt asking for content about her industry. Subscribe for more insider breakdowns on how PMs and founders actually use AI. #PersonalBrand #LinkedInStrategy #AIAgents #ContentStrategy #GrokBot #ProductManagement #Shorts"
+  },
+  {
+   "source": "Lenny's Newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth"
+   ],
+   "via": "rss",
+   "title": "🎙️ How I AI: Inside Microsoft’s bet on AI coworkers + Loom’s AI playbook",
+   "url": "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on",
+   "published": "2026-12-28",
+   "summary": "Your weekly listens from How I AI, part of the Lenny’s Podcast Network"
+  },
+  {
+   "source": "Lenny's Newsletter",
+   "type": "rss",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth"
+   ],
+   "via": "rss",
+   "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+   "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+   "published": "2026-12-28",
+   "summary": "Watch now (27 mins) | 🎙️ Loom’s Zach Waugh and Rick Messer show how they rebuilt the Loom Mac app from scratch with AI in six weeks"
+  },
+  {
+   "source": "Google AI blog",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-models"
+   ],
+   "via": "rss",
+   "title": "6 ways to stick to your 2027 resolutions with Search",
+   "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+   "published": "2026-12-28",
+   "summary": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027."
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Cloudy",
+   "url": "https://www.producthunt.com/products/cloudy-7",
+   "published": "2026-12-28",
+   "summary": "Only 567 KB – Cloudflare Workers in your Mac menu bar Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Ask by AllthingsPM",
+   "url": "https://www.producthunt.com/products/all-things-pm-ai-pm-course",
+   "published": "2026-12-28",
+   "summary": "Ask a product question, see who said it and where Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Latte",
+   "url": "https://www.producthunt.com/products/latte",
+   "published": "2026-12-28",
+   "summary": "Queue up Claude Code, close your laptop, go to bed Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Claude Saved Logins",
+   "url": "https://www.producthunt.com/products/claude",
+   "published": "2026-12-28",
+   "summary": "Let Claude sign in to websites and keep working for you Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "TinyASR by Telegram",
+   "url": "https://www.producthunt.com/products/telegram-messenger",
+   "published": "2026-12-28",
+   "summary": "Offline speech to text in 75 languages, about 35 MB a model Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "SwapCap",
+   "url": "https://www.producthunt.com/products/swapcap",
+   "published": "2026-12-28",
+   "summary": "Remap your Mac keyboard visually like swapping keycaps Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "ClipStyles",
+   "url": "https://www.producthunt.com/products/clipstyles",
+   "published": "2026-12-28",
+   "summary": "The video editor for Claude that makes finished reels Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Resaved",
+   "url": "https://www.producthunt.com/products/resaved",
+   "published": "2026-12-28",
+   "summary": "Every post you saved. One library on your Mac Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Jife",
+   "url": "https://www.producthunt.com/products/jife",
+   "published": "2026-12-28",
+   "summary": "Live English subtitles for Japanese TV, on your Google TV Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Claude Cross-Project Messaging",
+   "url": "https://www.producthunt.com/products/claude",
+   "published": "2026-12-28",
+   "summary": "Let your Claude projects talk to each other Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Willow Notetaker for iOS",
+   "url": "https://www.producthunt.com/products/willow-voice",
+   "published": "2026-12-28",
+   "summary": "Meeting notes you can take with you Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "ZigZag",
+   "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+   "published": "2026-12-28",
+   "summary": "Modern tools for machine embroidery Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Grind",
+   "url": "https://www.producthunt.com/products/grind-4",
+   "published": "2026-12-28",
+   "summary": "A macOS app for managing your beats and loops Discussion | Link"
+  },
+  {
+   "source": "Starter Story",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "indie-business",
+    "founders",
+    "case-studies"
+   ],
+   "via": "youtube-api",
+   "title": "I Started This Business In College. It's About To Hit $5M ARR",
+   "url": "https://www.youtube.com/watch?v=62rs5mQlPoM",
+   "published": "2026-12-28",
+   "summary": "This is how Elijah grew his creator marketplace, Vidovo, to $5M ARR. *90+ Million-dollar problems (business ideas):* https://clickhubspot.com/0luz Say hi to Elijah: https://www.linkedin.com/in/elijah-khasabo/ Check out Vidovo: https://www.vidovo.com/ Follow the Second Channel: @StarterStoryBuild We're hiring: starterstory.com/jobs Chapters: 0:00 - $5M ARR business 1:07 - Welcome, Elijah! 1:54 - What is the business? 2:48 - Numbers behind the business 3:57 - Solve hard problems! 4:42 - Founder background 5:40 - Finding and validating the idea 6:52 - Early growth days 8:23 - Early revenue 9:46 - Hitting $400K/month 11:17 - Pricing strategy 12:50 - Growth over the last year 14:52 - Profitability 15:32 - App demo 16:51 - Final advice This video is an educational case study of this founder’s experience. It is not financial advice and does not guarantee any income or results. Every business is different and your results may vary."
+  },
+  {
+   "source": "Starter Story",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "indie-business",
+    "founders",
+    "case-studies"
+   ],
+   "via": "youtube-api",
+   "title": "Dude built a 2,000-person waitlist and his app launch still flopped 🤯",
+   "url": "https://www.youtube.com/watch?v=lm330vcRdvg",
+   "published": "2026-12-28",
+   "summary": "Keoni built a waitlist of up to 2,000 people and the launch still flopped. He’s 19, and his first app ever, Cut AI, now makes around $600K/month. It uses AI to edit videos for UGC creators and TikTok Shop affiliates. He built the entire thing in public, even though a lot of people say you shouldn’t. Then May 23rd came around: “The launch just goes to crap. Like the product just was not nearly good enough.” So he and his team went silent. People were “so mad,” but he says it honestly built more hype."
+  },
+  {
+   "source": "The Skip (Nikhyl Singhal)",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "product-leadership",
+    "career"
+   ],
+   "via": "youtube-api",
+   "title": "Why all PMs should be thinking about the S-curve of growth #productmanagement",
+   "url": "https://www.youtube.com/watch?v=q-7xUpZs-bw",
+   "published": "2026-12-28",
+   "summary": ""
+  },
+  {
+   "source": "Every",
+   "type": "youtube",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "ai-native-work",
+    "ai-products"
+   ],
+   "via": "youtube-api",
+   "title": "How to Think About AI Learning Environments",
+   "url": "https://www.youtube.com/watch?v=DuSmVwT9POw",
+   "published": "2026-12-28",
+   "summary": "Subscribe to Every (free for 14 days): https://every.to/youtube-every-offer?utm_source=youtube&utm_campaign=thesis2027&utm_content=thesistalkautoresearch What makes an AI agent improve when you let it keep working? At Thesis: 2027, Good Start Labs’s Alex Duffy explores autoresearch and learning environments, using games to explain measurable goals, feedback, reward design, and the hard part of deciding what counts as success. Thesis: 2027 is made possible by our founding partners, Lovable and Notion. Lovable is the fastest way to turn ideas into software people love: https://link.lovable.dev/every Notion is the collaborative AI workspace where teams and agents work side by side: http://ntn.so/thesis Timestamps: 00:00 The gaming renaissance 03:22 From examples to learning environments 10:27 The verifier that tells an agent what works 12:06 StarSkirmish and repeated experimentation 16:38 Humans choose the goals and standards 18:19 Observability, rewards, and audience questions"
+  },
+  {
+   "source": "Hello China Tech",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "china",
+    "ai",
+    "consumer-tech"
+   ],
+   "via": "rss",
+   "title": "Meituan's Personal Agent Has Two Masters",
+   "url": "https://hellochinatech.com/p/meituan-xiaomei-ai-agent",
+   "published": "2026-12-28",
+   "summary": "Xiaomei acts for users, but merchants supply most of Meituan's core revenue, and ads are the part a good agent puts at risk."
+  },
+  {
+   "source": "Lenny's Podcast",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "career",
+    "ai-products"
+   ],
+   "via": "youtube-api",
+   "title": "What Music History Says About AI",
+   "url": "https://www.youtube.com/watch?v=EnVM0kVMoHg",
+   "published": "2026-12-27",
+   "summary": "Bob Dylan got booed for playing the electric guitar. Suno CPO Jack Brody shares what music history can teach us about the future of AI adoption."
+  },
+  {
+   "source": "Aakash Gupta (Product Growth)",
+   "type": "youtube",
+   "role": "people",
+   "priority": 1,
+   "tags": [
+    "product",
+    "growth",
+    "ai-pm",
+    "career"
+   ],
+   "via": "youtube-api",
+   "title": "Never Let a Model Ship Its Own Work",
+   "url": "https://www.youtube.com/watch?v=Fnxe5X2V4q8",
+   "published": "2026-12-27",
+   "summary": "Her single takeaway from months of building with agents: don't let models operate without a review step. In this clip, Rachel Dowling, a former VP of Product who now coaches women in product, walks through the pipeline she runs. Her agent drafts the PRD, then Opus 5.5 reviews it. The finished PRD goes to Cursor to generate tickets and build. Then an OpenAI model reviews those tickets after they're built, and only then does it deploy to Vercel. Different models at each review point, deliberately. The insight: she says quality goes up exponentially when other models check the work, both on PRDs and on code. A model reviewing its own output is checking whether the thing is internally consistent. A different model is the only one positioned to notice what the first one took for granted. Subscribe for more insider breakdowns on how PMs and founders actually use AI. #AIAgents #Cursor #Vercel #AIProductManagement #ProductManagement #GrokBot #Shorts"
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "published": "2026-12-27",
+   "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source"
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "published": "2026-12-27",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this tec..."
+  },
+  {
+   "source": "Simon Willison",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "ai-engineering",
+    "agents"
+   ],
+   "via": "rss",
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+   "published": "2026-12-27",
+   "summary": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulti..."
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Dinghy Chat",
+   "url": "https://www.producthunt.com/products/dinghy-2",
+   "published": "2026-12-27",
+   "summary": "Simple, open-source alternative to Crisp and Intercom Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "visiongrep",
+   "url": "https://www.producthunt.com/products/visiongrep",
+   "published": "2026-12-27",
+   "summary": "grep for images, built for AI agents Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Tower of HN",
+   "url": "https://www.producthunt.com/products/tower-of-hn",
+   "published": "2026-12-27",
+   "summary": "Walk into Hacker News and hear the comments out loud Discussion | Link"
+  },
+  {
+   "source": "Product Hunt",
+   "type": "rss",
+   "role": "frontier",
+   "priority": 1,
+   "tags": [
+    "launches"
+   ],
+   "via": "rss",
+   "title": "Blood Browser",
+   "url": "https://www.producthunt.com/products/blood-browser",
+   "published": "2026-12-27",
+   "summary": "A 26 MB headless browser written from scratch in Blood Discussion | Link"
+  },
+  {
+   "source": "Hello China Tech",
+   "type": "rss",
+   "role": "people",
+   "priority": 2,
+   "tags": [
+    "china",
+    "ai",
+    "consumer-tech"
+   ],
+   "via": "rss",
+   "title": "China's tech year in filings, and a 331-0 chip vote",
+   "url": "https://hellochinatech.com/p/weekly-recap-2026-12-27",
+   "published": "2026-12-27",
+   "summary": "What 188 articles taught me about China tech in 2026, plus OpenAI's robot hands. 10% off your first year to Dec 31."
+  }
+ ]
+}
